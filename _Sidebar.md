@@ -1,4 +1,4 @@
-### Implementations
+# Implementations
 - ModelConfig
 - ArticulatedConfig
 - CompoundConfig
