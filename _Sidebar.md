@@ -9,4 +9,5 @@
 - ViewerAffecterConfig
 
 # Other Data
-- ConfigReference
+- [ConfigReference](https://github.com/XanTheDragon/ThreeRingsSharp/wiki/ConfigReference)
+- [Parameters](https://github.com/XanTheDragon/ThreeRingsSharp/wiki/Parameters)
