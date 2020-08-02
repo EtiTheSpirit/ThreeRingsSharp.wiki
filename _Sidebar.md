@@ -1,5 +1,5 @@
 # Implementations
-- ModelConfig
+- [ModelConfig](https://github.com/XanTheDragon/ThreeRingsSharp/wiki/ModelConfig)
 - ArticulatedConfig
 - CompoundConfig
 - ConditionalConfig
